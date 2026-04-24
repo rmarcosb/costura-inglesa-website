@@ -193,15 +193,16 @@
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
     .about-img-block { position: relative; }
     .about-img-placeholder {
-      background: linear-gradient(135deg, #1C2B4A 0%, #253a68 100%);
       border-radius: 2px;
       aspect-ratio: 4/3;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       overflow: hidden;
     }
-    .about-img-placeholder svg { width: 120px; opacity: 0.15; }
+    .about-img-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
     .about-badge {
       position: absolute;
       bottom: -24px;
@@ -320,7 +321,7 @@
       <span>
         <a href="mailto:contacto@costurainglesa.com.mx">contacto@costurainglesa.com.mx</a>
         &nbsp;&nbsp;|&nbsp;&nbsp;
-        <a href="tel:+528112345678">+52 (81) 1234-5678</a>
+        <a href="tel:+528181307804">+52 (81) 8130-7804</a>
       </span>
     </div>
   </div>
@@ -392,11 +393,7 @@
       <div class="about-grid">
         <div class="about-img-block">
           <div class="about-img-placeholder">
-            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="white">
-              <path d="M60 10 L110 35 L110 85 L60 110 L10 85 L10 35 Z" stroke="white" stroke-width="2" fill="none"/>
-              <path d="M60 20 L100 40 L100 80 L60 100 L20 80 L20 40 Z" stroke="white" stroke-width="1.5" fill="none" opacity="0.5"/>
-              <circle cx="60" cy="60" r="8" fill="white" opacity="0.4"/>
-            </svg>
+            <img src="https://images.unsplash.com/file-1747939376688-baf9a4a454ffimage?w=800&q=80&auto=format&fit=crop" alt="Almacén de ropa Costura Inglesa" loading="lazy" />
           </div>
           <div class="about-badge">
             <div class="about-badge-num">27</div>
@@ -562,7 +559,7 @@
             </div>
             <div class="contact-row">
               <svg class="contact-row-icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-              <div class="contact-row-text"><strong>Teléfono</strong>+52 (81) 1234-5678</div>
+              <div class="contact-row-text"><strong>Teléfono</strong>+52 (81) 8130-7804</div>
             </div>
             <div class="contact-row">
               <svg class="contact-row-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
@@ -634,7 +631,7 @@
           <h4>Contacto</h4>
           <ul>
             <li><a href="mailto:contacto@costurainglesa.com.mx">contacto@costurainglesa.com.mx</a></li>
-            <li><a href="tel:+528112345678">+52 (81) 1234-5678</a></li>
+            <li><a href="tel:+528181307804">+52 (81) 8130-7804</a></li>
             <li><a href="#contacto">Enviar mensaje</a></li>
           </ul>
         </div>
